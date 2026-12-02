@@ -1,0 +1,15 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+
+# 大体积官方库包（pico/lib/adafruit_hid 已单独抽出，不需要提交整包）
+firmware/bundle-*/
+
+# 编辑器 / 系统
+.vscode/
+.idea/
+Thumbs.db
+desktop.ini

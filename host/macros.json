@@ -1,0 +1,101 @@
+{
+    "1": {
+        "name": "数字 1",
+        "actions": [
+            {
+                "action": "KEY",
+                "key": "1"
+            }
+        ]
+    },
+
+    "2": {
+        "name": "数字 2",
+        "actions": [
+            {
+                "action": "KEY",
+                "key": "2"
+            }
+        ]
+    },
+
+    "3": {
+        "name": "数字 3",
+        "actions": [
+            {
+                "action": "KEY",
+                "key": "3"
+            }
+        ]
+    },
+
+    "4": {
+        "name": "复制",
+        "actions": [
+            {
+                "action": "HOTKEY",
+                "keys": [
+                    "CTRL",
+                    "C"
+                ]
+            }
+        ]
+    },
+
+    "5": {
+        "name": "粘贴",
+        "actions": [
+            {
+                "action": "HOTKEY",
+                "keys": [
+                    "CTRL",
+                    "V"
+                ]
+            }
+        ]
+    },
+
+    "6": {
+        "name": "Alt Tab",
+        "actions": [
+            {
+                "action": "HOTKEY",
+                "keys": [
+                    "ALT",
+                    "TAB"
+                ]
+            }
+        ]
+    },
+
+    "7": {
+        "name": "输入测试文字",
+        "actions": [
+            {
+                "action": "TEXT",
+                "text": "Hello RP2040 Macro Keyboard!"
+            }
+        ]
+    },
+
+    "8": {
+        "name": "回车",
+        "actions": [
+            {
+                "action": "KEY",
+                "key": "ENTER"
+            }
+        ]
+    },
+
+    "9": {
+        "name": "ESC",
+        "actions": [
+            {
+                "action": "KEY",
+                "key": "ESC"
+            }
+        ]
+    }
+}
+
